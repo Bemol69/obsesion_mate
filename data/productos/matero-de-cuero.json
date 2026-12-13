@@ -1,21 +1,17 @@
 {
   "nombre": "Matero de cuero",
   "precio": 15000,
+  "precio_mayor": null,
+  "minimo_mayor": null,
   "foto": "/img/productos/matero-de-cuero-afiche.webp",
+  "galeria": [],
   "descripcion": "Matero negro con asa, remaches y costura a la vista. Personalízalo con grabado.",
   "incluye": [
     "Asa de cuero",
     "Hasta 2 grabados"
   ],
-  "etiqueta": "Personalizable",
-  "agotado": false,
-  "visible": true,
-  "orden": 100,
-  "galeria": [],
   "grabado": "incluido",
   "grabado_detalle": "Hasta 2 grabados",
-  "opciones_titulo": "",
-  "opciones": [],
   "grabado_tipos": [
     "nombre",
     "iniciales",
@@ -23,5 +19,11 @@
     "logo",
     "imagen"
   ],
-  "grabado_max": 2
+  "grabado_max": 2,
+  "opciones_titulo": "",
+  "opciones": [],
+  "etiqueta": "Personalizable",
+  "orden": 100,
+  "agotado": true,
+  "visible": true
 }
