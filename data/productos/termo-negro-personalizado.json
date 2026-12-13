@@ -10,19 +10,19 @@
     "Grabado personalizado",
     "Hasta 3 imágenes grabadas"
   ],
-  "etiqueta": "Personalizable",
-  "agotado": false,
-  "visible": true,
-  "orden": 115,
   "grabado": "incluido",
   "grabado_detalle": "Hasta 3 imágenes",
-  "opciones_titulo": "",
-  "opciones": [],
   "grabado_tipos": [
     "nombre",
     "frase",
     "logo",
     "imagen"
   ],
-  "grabado_max": 3
+  "grabado_max": 3,
+  "opciones_titulo": "",
+  "opciones": [],
+  "etiqueta": "Personalizable",
+  "orden": 115,
+  "agotado": true,
+  "visible": true
 }
