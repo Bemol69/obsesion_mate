@@ -1,0 +1,20 @@
+{
+  "nombre": "Mate cuero crudo premium",
+  "precio": 45000,
+  "precio_mayor": null,
+  "minimo_mayor": null,
+  "foto": "/img/productos/IMG_4827.webp",
+  "galeria": [],
+  "descripcion": "Mate cuero crudo , premium bolita",
+  "incluye": [],
+  "grabado": "incluido",
+  "grabado_detalle": "",
+  "grabado_tipos": [],
+  "grabado_max": null,
+  "opciones_titulo": "",
+  "opciones": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
