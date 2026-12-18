@@ -1,0 +1,20 @@
+{
+  "nombre": "Mate imperial interior calabaza , virola con diseño de hoja",
+  "precio": 40000,
+  "precio_mayor": null,
+  "minimo_mayor": null,
+  "foto": "/img/productos/IMG_4822.webp",
+  "galeria": [],
+  "descripcion": "",
+  "incluye": [],
+  "grabado": "incluido",
+  "grabado_detalle": "",
+  "grabado_tipos": [],
+  "grabado_max": null,
+  "opciones_titulo": "",
+  "opciones": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
