@@ -1,8 +1,6 @@
 {
   "nombre": "Premium",
-  "productos": [
-    "animal-print-interior-calabaza"
-  ],
+  "productos": [],
   "orden": 40,
   "visible": true
 }
